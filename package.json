@@ -5,7 +5,10 @@
   "description": "Self-hosted Gaming Studio J portal with multiplayer lobby, chat, scores and admin analytics.",
   "main": "server.js",
   "scripts": {
+    "dev": "node server.js",
     "start": "node server.js",
+    "build": "npm run check",
+    "lint": "node --check server.js && node --check assets/app.js && node --check assets/lobby.js && node --check assets/learning-engine.js && node --check games/spelling-bee/spelling-bee.js && node --check games/island-science-explorers/game.js && node --check games/caribbean-community-quest/game.js && node --check scripts/gameplay-smoke.js",
     "check": "node --check server.js && node --check assets/learning-engine.js && node --check games/spelling-bee/spelling-bee.js && node --check games/island-science-explorers/game.js && node --check games/caribbean-community-quest/game.js && node scripts/gameplay-smoke.js"
   },
   "engines": {
